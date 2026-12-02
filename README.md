@@ -1,34 +1,30 @@
-# Alex Julian — Building AI Anthems
+# Alex Julian — AI music producer and founder of AI Anthems
 
 **Music 2.0 — Enter the Song.**
 
-> Human is the star, AI is the amplifier, nature is the stage.
+I write original songs, direct their cinematic worlds, and build the websites where people can watch, listen, and make their own mixes. Across all three sites, my starting point is the same: humans are the stars. AI is the amplifier.
 
-I’m Alex Julian, an AI music producer and the founder of [AI Anthems](https://aianthems.com). I write original songs, create their music videos, and build the software people use to explore them.
+## [AI Anthems](https://aianthems.com)
 
-## AI Anthems · The flagship
+**A song can become an entire world.** AI Anthems is my flagship. I write about people, inventions, and moments that deserve a song. In [Make Science Fiction Real V2](https://aianthems.com/anthems/make-science-fiction-real-v2), Elon Musk’s childhood reading leads to rockets and an imagined garden on Mars. I let the picture emerge from ASCII characters into black and white, then full color.
 
-**A song can become an entire world.** [Watch Make Science Fiction Real V2](https://aianthems.com/anthems/make-science-fiction-real-v2). I let the images emerge from ASCII characters into black and white, then full color. The song travels from the science fiction Elon Musk read as a boy to a garden I imagine on Mars.
+[Explore the anthem library](https://aianthems.com/anthems) · [Find a radio station](https://aianthems.com/radio/stations) · [Musical marketing](https://aianthems.com/business/musical-marketing)
 
-[![AI Anthems homepage with its gold identity, cinematic banana-suit hero, Music 2.0 invitation, and radio controls](assets/ai-anthems.jpg)](https://aianthems.com)
+[![AI Anthems homepage with Justin Sun in a banana suit above the Music 2.0 invitation](assets/ai-anthems.jpg)](https://aianthems.com)
 
-[Explore the music](https://aianthems.com/anthems) · [Find a station](https://aianthems.com/radio) · [Musical marketing](https://aianthems.com/business/musical-marketing)
+## [SI Anthems](https://sianthems.com)
 
-## More musical worlds
+SI Anthems is my soundtrack for the Super Intelligence Age. I write about mathematical discovery, the race to build AI, and life beyond Earth. There’s political comedy here, too. In [Super Intelligence](https://sianthems.com/anthems/super-intelligence), I turn the idea of renaming artificial intelligence into a campaign chant. [SI Anthems Radio](https://sianthems.com/radio/si-anthems) plays the homepage selections in sequence.
 
-### SI Anthems
+[![SI Anthems homepage with a cast in fire couture beneath the words America Enters a New Age](assets/si-anthems.jpg)](https://sianthems.com)
 
-[The soundtrack of the Super Intelligence Age](https://sianthems.com) — songs and cinematic worlds exploring technology, ambition, and imagined futures.
+## [Hot Girl Anthems](https://hotgirlanthems.com)
 
-[![SI Anthems homepage with its star logo, cinematic fire-couture artwork, America Enters a New Age headline, and radio controls](assets/si-anthems.jpg)](https://sianthems.com)
+I build each Hot Girl Anthems song around its leading woman. Her style sets the wardrobe, her personality shapes the comedy, and a small moment can carry the whole chorus. In [Short Hair, Don’t Care](https://hotgirlanthems.com/anthems/short-hair-dont-care), Ama Rio gets a haircut and I give her new curls a royal entrance.
 
-### Hot Girl Anthems
+The [Ama Rio Universe](https://hotgirlanthems.com/universes/ama-rio) collects her songs in one place. [Hot Girl Radio](https://hotgirlanthems.com/radio/hot-girl) plays the wider cast in a continuous mix. I also publish rankings, history, astrology, and theory on the [Hot Girl Anthems Blog](https://hotgirlanthems.com/blog).
 
-At [Hot Girl Anthems](https://hotgirlanthems.com), I write character-led songs and dress their stars in fantasy couture. That sense of play carries into the [Hot Girl Anthems Blog](https://hotgirlanthems.com/blog), where I publish rankings, history, astrology, and Hot Girl Theory.
-
-[Meet Ada Lovelace, rated 100/100](https://hotgirlanthems.com/blog/posts/ada-lovelace). I put her in a coat of fire for her portrait. The rankings panel’s biggest concern is how to ask her out in 1843.
-
-[![Ada Lovelace in a coat of fire against a neon grid, striped sunset, and blue lightning](https://media.hotgirlanthems.com/images/posters/ada-lovelace-fire-coat.webp)](https://hotgirlanthems.com/blog/posts/ada-lovelace)
+[![Hot Girl Anthems homepage with fire couture, pink lightning, and a synthwave sunset](assets/hot-girl-anthems.jpg)](https://hotgirlanthems.com)
 
 ## What I’m building
 
