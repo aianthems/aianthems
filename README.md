@@ -4,11 +4,11 @@
 
 > Human is the star, AI is the amplifier, nature is the stage.
 
-I’m an AI music producer and the founder of **AI Anthems**. I create original songs, cinematic music videos, and software experiences through AI-assisted development — bringing music, visual worlds, and human–AI creativity together.
+I’m Alex Julian, an AI music producer and the founder of [AI Anthems](https://aianthems.com). I write original songs, create their music videos, and build the software people use to explore them.
 
 ## AI Anthems · The flagship
 
-**A song can become an entire world.** [AI Anthems](https://aianthems.com) is my flagship music platform: original releases, full-length music videos, searchable catalogs, mixtapes, and radio built around people, ideas, and cultural moments.
+**A song can become an entire world.** [Watch Make Science Fiction Real V2](https://aianthems.com/anthems/make-science-fiction-real-v2). I let the images emerge from ASCII characters into black and white, then full color. The song travels from the science fiction Elon Musk read as a boy to a garden I imagine on Mars.
 
 [![AI Anthems homepage with its gold identity, cinematic banana-suit hero, Music 2.0 invitation, and radio controls](assets/ai-anthems.jpg)](https://aianthems.com)
 
@@ -30,9 +30,8 @@ I’m an AI music producer and the founder of **AI Anthems**. I create original 
 
 ## What I’m building
 
-- **Music publishing, catalogs, and radio — live.** Original songs and videos with search, individual anthem pages, mixtapes, and curated stations across the music platforms.
-- **[Musical Astrology](https://hotgirlanthems.com/projects/musical-astrology) — live and growing.** Twelve zodiac anthems and an interactive sky wheel connect celestial selections with symbolism and available music. The wider course is still in development.
-- **[ENTER THE SONG](https://aianthems.com/enter-the-song) — preparing a controlled pilot.** An invitation for possible participation in future AI-assisted music videos. Applications are currently closed. Interactive musical worlds and hybrid human–AI concerts are future ambitions.
+- **[Musical Astrology](https://hotgirlanthems.com/projects/musical-astrology).** I set the zodiac to music. Follow the twelve signs from Aries to Pisces, pick a planet on the interactive sky wheel to hear its anthem, or explore the lessons for all twelve houses.
+- **[ENTER THE SONG](https://aianthems.com/enter-the-song).** Adults 18 and older can apply to be considered as extras in future AI-assisted music videos. If I invite someone into a production, their portrayal requires a separate agreement for that project. Interactive musical worlds and hybrid human–AI concerts are longer-term ambitions.
 
 **Stack:** Next.js · TypeScript · React · Supabase · Vercel · Cloudflare R2 · Playwright
 
@@ -40,7 +39,7 @@ I’m an AI music producer and the founder of **AI Anthems**. I create original 
 
 My educational projects carry the same interest in human agency into everyday practice:
 
-- **[AI Yoga Masters](https://aiyogamasters.com)** — educational practices for using AI with greater attention and discernment. A live school with 64 lessons, yoga flows, meditations, and optional browser-local reading progress. [Public repository](https://github.com/aianthems/ai-yoga-masters).
+- **[AI Yoga Masters](https://aiyogamasters.com)** — I teach attention and discernment through 64 lessons across seven chapters, with yoga flows and meditations you can practice alongside them. [Public repository](https://github.com/aianthems/ai-yoga-masters).
 - **[Tree Yoga School](https://treeyogaschool.com)** — nature-centered yoga education, with outdoor practices, a Tree Library, a Champion Tree Map, and guides to trees you can visit. [Public repository](https://github.com/aianthems/tree-yoga-school).
 
 ## Build something extraordinary with me
