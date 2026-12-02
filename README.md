@@ -24,9 +24,11 @@ I’m Alex Julian, an AI music producer and the founder of [AI Anthems](https://
 
 ### Hot Girl Anthems
 
-[Glamour, fantasy fashion, and cinematic music](https://hotgirlanthems.com) — extravagant visual storytelling, character-led anthems, and themed listening experiences.
+At [Hot Girl Anthems](https://hotgirlanthems.com), I write character-led songs and dress their stars in fantasy couture. That sense of play carries into the [Hot Girl Anthems Blog](https://hotgirlanthems.com/blog), where I publish rankings, history, astrology, and Hot Girl Theory.
 
-[![Hot Girl Anthems homepage with its pink identity, a woman facing the viewer in fire couture, Hottest Music on Earth headline, and radio controls](assets/hot-girl-anthems.jpg)](https://hotgirlanthems.com)
+[Meet Ada Lovelace, rated 100/100](https://hotgirlanthems.com/blog/posts/ada-lovelace). I put her in a coat of fire for her portrait. The rankings panel’s biggest concern is how to ask her out in 1843.
+
+[![Ada Lovelace in a coat of fire against a neon grid, striped sunset, and blue lightning](https://media.hotgirlanthems.com/images/posters/ada-lovelace-fire-coat.webp)](https://hotgirlanthems.com/blog/posts/ada-lovelace)
 
 ## What I’m building
 
